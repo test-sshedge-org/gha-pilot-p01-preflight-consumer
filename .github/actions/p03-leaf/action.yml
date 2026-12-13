@@ -9,10 +9,10 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-name: P03 leaf (base)
+name: P03 leaf
 description: Calls the inert external fixture
 runs:
   using: composite
   steps:
     - name: Declare the external revision
-      uses: sshedge71/test-allowlist-action-src2-1796737202@a846bbe671bfc153134ccf69bebfc4d695383f41
+      uses: sshedge71/test-allowlist-action-src2-1796737202@53f5af6f6e08df1a220ce01c2c54685b3c083b75

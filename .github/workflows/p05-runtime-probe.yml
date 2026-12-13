@@ -16,6 +16,6 @@ on:
 permissions: {}
 jobs:
   call-middle:
-    uses: test-sshedge-org/gha-fixture-action-nested-sha/.github/workflows/cond-middle.yml@ac5b36c8e621c006f982216c3822e9f6f82a2e7e
+    uses: test-sshedge-org/gha-fixture-action-nested-sha/.github/workflows/cond-middle.yml@b0b08dc00c70647e434d79cd682bd3902e10268e
     with:
       run_guarded: false

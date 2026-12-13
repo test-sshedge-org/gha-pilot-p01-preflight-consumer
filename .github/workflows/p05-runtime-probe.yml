@@ -9,13 +9,13 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-name: P05 reusable workflow probe (base)
+name: P05 reusable workflow probe
 on:
   pull_request:
     branches: [p05-base]
 permissions: {}
 jobs:
   call-middle:
-    uses: test-sshedge-org/gha-fixture-action-nested-sha/.github/workflows/cond-middle.yml@24e1b30d1bdb9e2329b2468fc40a956d5bcdd250
+    uses: test-sshedge-org/gha-fixture-action-nested-sha/.github/workflows/cond-middle.yml@ac5b36c8e621c006f982216c3822e9f6f82a2e7e
     with:
       run_guarded: false

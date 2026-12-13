@@ -24,6 +24,6 @@ jobs:
     steps:
       - name: Declare the remote composite without executing it
         if: ${{ false }}
-        uses: test-sshedge-org/gha-fixture-action-nested-sha@7a4ec57873c6d183f28b443a05a0aeb03d70666d
+        uses: test-sshedge-org/gha-fixture-action-nested-sha@e9591260de5ebefcd81065c76fa495b1bc8b6a22
       - name: Report that the target workflow started
         run: echo "P04 runtime probe reached the final step"

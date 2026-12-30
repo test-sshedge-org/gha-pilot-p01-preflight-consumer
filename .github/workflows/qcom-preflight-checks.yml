@@ -10,23 +10,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-name: Active lockfile real Preflight v2 startup probe
+name: Active lockfile cross-repo Preflight pilot
 on:
   push:
     branches: [lock-pilot-active-20261230]
-permissions:
-  contents: read
-  security-events: write
+permissions: {}
 jobs:
   preflight:
-    uses: qualcomm/qcom-reusable-workflows/.github/workflows/reusable-qcom-preflight-checks-orchestrator.yml@v2
-    with:
-      enable-semgrep-scan: false
-      enable-repolinter-check: false
-      enable-repo-policy-check: false
-      enable-copyright-license-check: false
-      enable-commit-email-check: false
-      enable-dependency-review: false
-      enable-dependency-confusion-scan: false
-      enable-commit-msg-check: false
-      enable-armor-checkers: false
+    uses: test-sshedge-org/gha-exp-reusable-only-lock/.github/workflows/c-called.yml@lock-pilot-active-20261230-covered-provider

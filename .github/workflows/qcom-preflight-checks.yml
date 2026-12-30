@@ -19,7 +19,7 @@ permissions:
   security-events: write
 jobs:
   preflight:
-    uses: qualcomm/qcom-reusable-workflows/.github/workflows/reusable-qcom-preflight-checks-orchestrator.yml@508ba7dbbf056d52c1fcb835b786cf60f84fcc92
+    uses: qualcomm/qcom-reusable-workflows/.github/workflows/reusable-qcom-preflight-checks-orchestrator.yml@v2
     with:
       enable-semgrep-scan: false
       enable-repolinter-check: false

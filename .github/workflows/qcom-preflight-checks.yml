@@ -17,4 +17,4 @@ on:
 permissions: {}
 jobs:
   preflight:
-    uses: test-sshedge-org/gha-exp-reusable-only-lock/.github/workflows/c-called.yml@5e8062cdb7f33c2cfe795b7a18c0dac8dd89d1f7
+    uses: test-sshedge-org/gha-exp-reusable-only-lock/.github/workflows/c-called.yml@a660d51f53a9d1f37ffcb8f87a6e6d8824ee0ba3
